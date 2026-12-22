@@ -32,10 +32,6 @@ Triangular o cuadrada, con varillas de 30 cm, tornillos M3 y cuerda. Crece por t
 <a id="para-qué-sirve"></a>
 ## Para qué sirve
 
-Cuando un nodo **Meshtastic** o **MeshCore** se va a quedar un tiempo en el mismo sitio, un trípode se queda corto: hace
-falta una base que se pueda clavar al suelo, más rigidez y un lugar para la caja del nodo. Esta torre es una celosía
-ligera de varillas y cuerda, con una antena ligera arriba.
-
 <table>
   <tr>
     <td width="40%" align="center"><img src="images/tower_spin.gif" alt="La torre cuadrada montada girando" width="100%"></td>
