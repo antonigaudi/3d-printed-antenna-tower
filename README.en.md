@@ -202,8 +202,3 @@ images/  renders
 > [CC BY-NC-SA 4.0](LICENSE): you can print, remix and share this design as long as you credit the author, don't use it
 > commercially and share your remixes under the same license. If you want to sell prints, ask the author first.
 
-<div align="center">
-
-Did it help with your node? Give the repo a ⭐ and share a photo of your setup in *Issues*.
-
-</div>
